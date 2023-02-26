@@ -1,5 +1,5 @@
 Main menu
 
-# Setup
+## Setup
 
 Import in your project
