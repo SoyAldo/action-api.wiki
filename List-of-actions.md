@@ -32,6 +32,6 @@ format: '[sound] type volume pitch'
 ***
 ## Title
 ```YML
-format: '[title] line 1;line 2'
+format: '[title] line 1;line 2;fadein;stay;fadeout'
 ```
 ***
