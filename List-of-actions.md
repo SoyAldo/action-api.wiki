@@ -5,6 +5,11 @@
 format: '[actionbar] text'
 ```
 ***
+## Broadcast
+```YML
+format: '[broadcast] text'
+```
+***
 ## Console
 ```YML
 format: '[console] command args...'
