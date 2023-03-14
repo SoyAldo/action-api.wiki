@@ -3,4 +3,4 @@
 ## Setup
 
 * [Import in your project](https://github.com/SoyAldo/action-api/wiki/Import-in-your-project)
-* [Link of types](https://github.com/SoyAldo/action-api/wiki/List-of-actions)
+* [List of types](https://github.com/SoyAldo/action-api/wiki/List-of-actions)
