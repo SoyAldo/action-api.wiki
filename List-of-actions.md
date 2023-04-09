@@ -15,12 +15,6 @@ format: '[broadcast] text'
 format: '[console] command args...'
 ```
 ***
-## Effect
-```YML
-format: '[effect] type duration'
-```
-### Types: atom, bigbang, bleed, circle, cloud, cone, cube, cuboid, cylinder, dna, donut, dragon, earth, explode, flame, grid, heart, helix, hill, line, love, music, plot, pyramid, shield, skyrocket, smoke, sphere, square, star, tornado, trace, turn, vortex, warp, wave
-***
 ## Message
 ```YML
 format: '[message] your message...'
