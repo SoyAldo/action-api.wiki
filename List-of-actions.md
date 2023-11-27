@@ -4,11 +4,13 @@
 ```YML
 format: '[actionbar] text'
 ```
+`Support MineDown`
 ***
 ## Broadcast
 ```YML
 format: '[broadcast] text'
 ```
+`Support MineDown`
 ***
 ## Console
 ```YML
@@ -19,6 +21,7 @@ format: '[console] command args...'
 ```YML
 format: '[message] your message...'
 ```
+`Support MineDown`
 ***
 ## Player
 ```YML
